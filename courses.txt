@@ -1,0 +1,3 @@
+compiler design A+
+artificial intiligence b+
+data communication c+
